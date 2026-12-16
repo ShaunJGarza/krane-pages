@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>From Breakroom to Boardroom: Shaun Garza's 19-Year Contact Center Journey</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1a1a1a;--gold:#d4af37;--smoke:#f5f5f5;--ember:#ff6b35;--sky:#87CEEB;--pink:#ff2e63;--purple:#9b59b6;--cyan:#00d2ff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;background:linear-gradient(to bottom,var(--smoke),#fff);color:var(--ink);line-height:1.75;overflow-x:hidden}
+.container{max-width:960px;margin:0 auto;padding:0 20px}
+.emo{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+
+/* particles (decorative) */
+.particles{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.particle{position:absolute;bottom:-20px;background:radial-gradient(circle,var(--gold),transparent);border-radius:50%;opacity:0;animation:rise 9s infinite ease-in}
+@keyframes rise{0%{transform:translateY(0) scale(.2);opacity:0}30%{opacity:.4}100%{transform:translateY(-110vh) scale(1.4);opacity:0}}
+
+/* HERO (no external photo, no 100vh so it works inside an embed) */
+.hero{position:relative;z-index:1;min-height:560px;display:flex;align-items:center;text-align:center;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#0b1d33 0%,#173a5e 45%,#c2410c 130%)}
+.hero::before{content:'\1F37D\FE0F';font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;position:absolute;right:-20px;bottom:-30px;font-size:15rem;opacity:.1;transform:rotate(-12deg)}
+.hero-content{width:100%;padding:70px 20px;animation:fadeInDown 1.2s ease-out both}
+.hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2.3rem,7vw,4.6rem);font-weight:900;line-height:1.08;margin-bottom:24px;background:linear-gradient(90deg,#fff,var(--gold),var(--ember),#fff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{font-size:clamp(1.02rem,2.4vw,1.3rem);max-width:820px;margin:0 auto 34px;opacity:.97}
+.scroll-hint{display:inline-block;background:none;border:2px solid var(--gold);color:var(--gold);font:inherit;font-weight:700;border-radius:999px;padding:10px 22px;cursor:pointer;animation:bounce 2s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* CHAPTERS (visible by default; animate only when JS runs) */
+.chapter{position:relative;z-index:1;padding:90px 20px;overflow:hidden}
+.js .chapter{opacity:0;transform:translateY(50px);transition:opacity 1s ease,transform 1s ease}
+.js .chapter.visible{opacity:1;transform:none}
+.chapter:nth-of-type(even){background:linear-gradient(135deg,#fdfdfd,#f2f5f8)}
+.chapter h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;background:linear-gradient(90deg,var(--ember),var(--gold),var(--pink));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:34px;display:inline-block;position:relative}
+.chapter h2::after{content:'';position:absolute;left:0;bottom:-14px;width:110px;height:7px;border-radius:4px;background:linear-gradient(90deg,var(--gold),var(--ember),transparent)}
+.chapter p{font-size:1.15rem;margin-bottom:20px;max-width:820px}
+.chapter .emoji{font-size:3.2rem;display:block;margin:24px 0 6px;filter:drop-shadow(0 0 14px var(--gold));animation:floatEmoji 3.2s infinite ease-in-out}
+@keyframes floatEmoji{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 22px}
+.facts span{background:#fff;border:2px solid #ffe2d3;color:#a63e0b;font-weight:700;border-radius:999px;padding:6px 14px;font-size:.9rem}
+
+/* TIMELINE */
+.timeline{position:relative;z-index:1;padding:90px 20px;background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);color:#fff;overflow:hidden}
+.timeline h2{text-align:center;font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.9rem,5vw,3rem);margin-bottom:50px;color:var(--gold)}
+.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;position:relative}
+.tl::before{content:'';position:absolute;left:0;right:0;top:13px;height:6px;border-radius:6px;background:linear-gradient(90deg,var(--ember),var(--gold),var(--pink),var(--cyan));transform-origin:left;animation:grow 2.5s ease-out both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.ms{position:relative;padding-top:38px;text-align:center}
+.ms .dot{position:absolute;top:0;left:50%;transform:translateX(-50%);width:32px;height:32px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 8px rgba(212,175,55,.3);animation:pulseDot 2s infinite}
+@keyframes pulseDot{0%,100%{box-shadow:0 0 0 8px rgba(212,175,55,.3)}50%{box-shadow:0 0 0 14px rgba(212,175,55,.1)}}
+.ms .card{background:rgba(255,255,255,.08);border-radius:14px;padding:16px 14px;height:100%;transition:transform .3s,background .3s}
+.ms:hover .card{transform:translateY(-6px);background:rgba(255,255,255,.15)}
+.ms .year{font-weight:900;color:var(--cyan);font-size:1.3rem}
+.ms strong{display:block;margin:4px 0}
+.ms span{font-size:.9rem;opacity:.92}
+
+.xl{color:#b4400c;font-weight:600;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;transition:color .2s}.xl:hover{color:var(--pink)}.xl strong{color:inherit}.tlk{color:var(--cyan);text-decoration:none}.tlk:hover{color:#fff}
+/* CTA */
+.cta-final{position:relative;z-index:1;text-align:center;padding:100px 20px;color:#fff;background:linear-gradient(135deg,#0ea5e9,var(--purple),var(--pink));background-size:300% 300%;animation:shift 12s ease infinite}
+@keyframes shift{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+.cta-final h3{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2rem,5.5vw,3.3rem);margin-bottom:22px}
+.cta-final p{font-size:1.15rem;max-width:760px;margin:0 auto 14px}
+.cta-btn{display:inline-block;background:#fff;color:#c2410c;padding:16px 38px;border-radius:50px;font-weight:700;font-size:1.1rem;text-decoration:none;margin:14px 8px 0;box-shadow:0 12px 30px rgba(0,0,0,.28);transition:transform .3s,box-shadow .3s}
+.cta-btn:hover{transform:translateY(-5px) scale(1.04);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+
+@keyframes fadeInDown{from{opacity:0;transform:translateY(-40px)}to{opacity:1;transform:none}}
+@media(max-width:1000px){.tl{grid-template-columns:repeat(3,1fr)}.tl::before{display:none}}
+@media(max-width:800px){.tl{grid-template-columns:1fr 1fr}.tl::before{display:none}.ms{padding-top:44px}}
+@media(max-width:520px){.tl{grid-template-columns:1fr}.chapter{padding:64px 18px}.hero::before{font-size:8rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .chapter{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<script>document.documentElement.className='js'</script>
+<div class="particles" id="particles" aria-hidden="true"></div>
+
+<header class="hero">
+  <div class="container hero-content">
+    <h1>From Breakroom to Boardroom</h1>
+    <p>In 2006 I was selling lunch in the Convergys breakroom, $150 a day, one of four vendors fighting for the same customers. I changed the game, became the only vendor, and one conversation with a site leader turned that hustle into a 19-year journey of grit, innovation and leadership: turning stalled programs into results, one 90-day sprint at a time.</p>
+    <button class="scroll-hint" id="hint" type="button">Start the story <span class="emo">&#11015;&#65039;</span></button>
+  </div>
+</header>
+
+<section class="chapter" id="ch1">
+  <div class="container">
+    <h2>2006: The Day I Became the Only Vendor</h2>
+    <p>The breakroom buzzed with hunger and competition. Four vendors, me included, scraped for lunch sales at Convergys. The challenge I was handed: reach <strong>$1,200 a day in 90 days</strong>.</p>
+    <p>I built surveys on napkins, tracked every order and launched a-la-carte menus and daily specials. Within two weeks the lines were out the door and revenue climbed from <strong>$150 to $1,700 a day</strong>. The other vendors faded out, and I became the only caterer in the building.</p>
+    <div class="facts"><span>$150 &rarr; $1,700 a day</span><span>1 of 4 vendors &rarr; the only one</span></div>
+    <div class="emoji emo">&#128666;&#128168;</div>
+    <p>A site leader asked to see my plan. I had 12 hours to build it, and I turned it into a 20-slide deck. The next day I was moved out of the breakroom and into the contact center. I thought it was the end. It was the beginning.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch2">
+  <div class="container">
+    <h2>2006&ndash;2008: From Phones to Team Leader</h2>
+    <p>A few weeks on the phones, then SME and trainer, then <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/coaching-hub" target="_top"><strong>Team Leader</strong></a> with up to 30 direct reports across 8 call types. The program was bleeding: low first-call resolution, frustrated customers, disengaged reps.</p>
+    <p>I ran daily huddles at 6:45 AM, held one-on-ones at lunch and coached billing scripts in the break room. In the second quarter of 2008 I earned the <strong>Power of One Champion</strong> award.</p>
+    <div class="facts"><span>Up to 30 direct reports</span><span>8 call types</span><span>Power of One Champion, Q2 2008</span></div>
+    <div class="emoji emo">&#127942;&#129351;</div>
+  </div>
+</section>
+
+<section class="chapter" id="ch3">
+  <div class="container">
+    <h2>2007: The $6M Leak I Plugged</h2>
+    <p>Sales breakage ran above 60%, with more than $6M lost by August 2007. Agents did not know what the misses were costing them in payouts. I saw the human cost: frustrated reps, lost trust and missed bonuses.</p>
+    <p>I built the <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/sales-hub" target="_top"><strong>Incentive Compensation Letter</strong></a>: personalized, mail-merged and data-driven, showing each agent what they were earning and what they were leaving on the table. Sales rose from <strong>29% to 176% of goal</strong> in four months, and more than 600 agents were paid over $86,000 in one month. <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/coaching-hub" target="_top">A Breakage Coaching Pivot</a> followed, taking breakage from 45%+ to 9.45%.</p>
+    <p>The local business paper ran a photo of the $87,591 ceremonial incentive check. It was just the beginning.</p>
+    <div class="facts"><span>29% &rarr; 176% of goal</span><span>Breakage 45%+ &rarr; 9.45%</span><span>$6MM+ loss cut in 90 days</span></div>
+    <div class="emoji emo">&#128200;&#128176;</div>
+  </div>
+</section>
+
+<section class="chapter" id="ch4">
+  <div class="container">
+    <h2>2012&ndash;2013: Data That Moved a Whole Site</h2>
+    <p>As a business analyst on an 800-FTE site, I <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/performance-hub" target="_top">built reporting templates and a cluster-management workbook</a> that gave every leader the same view of AHT, quality, sales, VOC and transfers.</p>
+    <p><a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/customer-experience-hub" target="_top">Using more than 10,000 customer surveys</a>, we grew the A/B agent groups from under 15% to over 38%, and the site climbed from <strong>#46 to #1 in 90 days</strong>. <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/sales-hub" target="_top">A chat-based sales tracker</a> lifted the close rate from 0.08% to 1.51%.</p>
+    <div class="facts"><span>Site #46 &rarr; #1 in 90 days</span><span>A/B agents &lt;15% &rarr; &gt;38%</span><span>Close rate 0.08% &rarr; 1.51%</span></div>
+    <div class="emoji emo">&#129504;&#128202;</div>
+  </div>
+</section>
+
+<section class="chapter" id="ch5">
+  <div class="container">
+    <h2>2018&ndash;2019: Building an NPS Program from Zero</h2>
+    <p>I was handed a cable client's enterprise billing and repair lines and a health-plan program expected to ramp down. The previous manager was gone. I saw opportunity.</p>
+    <p>I <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/customer-experience-hub" target="_top"><strong>started the NPS program from scratch</strong></a>, with no process and no tools. I built workflows on existing systems, reviewed 40,000+ surveys a month and delivered weekly VP-level readouts. The team grew from 50 to 200+ FTEs and the reporting earned a <strong>"Best in Class"</strong> recognition.</p>
+    <p>For the health-plan program, ramping up instead of down won <strong>4 extra months of business</strong>. Four lines of business. One leader. One mission: prove value.</p>
+    <div class="facts"><span>50 &rarr; 200+ FTEs</span><span>40,000+ surveys a month</span><span>4 extra months of business</span></div>
+    <div class="emoji emo">&#11088;&#128640;</div>
+  </div>
+</section>
+
+<section class="timeline" aria-label="Career timeline">
+  <div class="container">
+    <h2>The Climb in One Breath</h2>
+    <div class="tl">
+      <div class="ms"><div class="dot"></div><div class="card"><div class="year"><a class="xl tlk" href="https://shaunkrane.wixsite.com/shaunjgarza/sales-hub" target="_top">2007&ndash;2010 &rarr;</a></div><strong>Sales Coach and Interim Manager</strong><span>500 FTEs | 49% &rarr; 174% of goal | $87K+ in incentives recognized</span></div></div>
+      <div class="ms"><div class="dot"></div><div class="card"><div class="year"><a class="xl tlk" href="https://shaunkrane.wixsite.com/shaunjgarza/performance-hub" target="_top">2012 &rarr;</a></div><strong>Business Analyst</strong><span>Site #46 &rarr; #1 in 90 days | A/B agents &lt;15% &rarr; &gt;38%</span></div></div>
+      <div class="ms"><div class="dot"></div><div class="card"><div class="year"><a class="xl tlk" href="https://shaunkrane.wixsite.com/shaunjgarza/customer-experience-hub" target="_top">2018&ndash;2019 &rarr;</a></div><strong>Operations Manager</strong><span>NPS program from zero | 40,000+ surveys a month | "Best in Class"</span></div></div>
+      <div class="ms"><div class="dot"></div><div class="card"><div class="year"><a class="xl tlk" href="https://shaunkrane.wixsite.com/shaunjgarza/quality-hub" target="_top">2024&ndash;2025 &rarr;</a></div><strong>P&amp;C Licensed Supervisor</strong><span>Penalties $100K&ndash;$120K &rarr; under $25K | 33% AHT drop</span></div></div>
+      <div class="ms"><div class="dot"></div><div class="card"><div class="year"><a class="xl tlk" href="https://shaunkrane.wixsite.com/shaunjgarza/projects-hub" target="_top">2025&ndash;2026 &rarr;</a></div><strong>Senior Advisor, then Portugal</strong><span>98%+ CSAT in 30 days | Married Aug 2026 | Residency approved Dec 2026</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="ch6">
+  <div class="container">
+    <h2>2022: When the Engine Stopped</h2>
+    <p>The program was in the red and I was leading 450 FTEs on fumes. Then the aftermath of COVID hit, a long recovery that forced a hard decision. I resigned, after two weeks of documenting everything so the team could keep going.</p>
+    <p>I lost the role I had built. I did not lose the fire, the methodology or the belief that <em>a struggling program can be turned around in 90 days</em>.</p>
+    <div class="emoji emo">&#128148;&#128293;</div>
+  </div>
+</section>
+
+<section class="chapter" id="ch7">
+  <div class="container">
+    <h2>2023&ndash;2025: The Comeback</h2>
+    <p>After recovering I sent 500+ applications and landed few interviews. In early 2023 I went back to my former employer, Everise, in an entry-level seat. Within weeks came a staff-reduction notice, then an extension, then an offer: train for a Property &amp; Casualty license on my own time, or move on. I trained. The licensing team enrolled me in the wrong exam, so I studied again and passed the right one. I came out with <strong>two licenses</strong>.</p>
+    <p>Back on the floor I did what I always do and built what the program was missing. For an insurance client I <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/content-hub" target="_top">built an interactive resource center</a> so agents had setups, troubleshooting and best practices in one place. For a credit-monitoring client <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/content-hub" target="_top">I built a SharePoint hub, a "One Stop Shop"</a> that put breach scripting, performance results, enrollment tracking and an escalation form on a single page. In March 2024 I was promoted to <strong>SME</strong>, mentoring new hires.</p>
+    <p>In July 2024 I stepped back into leadership as a <strong>Licensed P&amp;C Supervisor</strong> over 18&ndash;22 licensed professionals. Escalation penalties had run <strong>$100K&ndash;$120K</strong>. <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/quality-hub" target="_top">Daily escalation reviews with root-cause coaching</a> took them to <strong>under $25K</strong>. <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/performance-hub" target="_top">A macro-driven approval SOP</a> cut weekly timecard work from 120 hours to 15, and <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/coaching-hub" target="_top">a Transition Program for a 38-FTE pilot team</a> posted the highest QA scores within 30 days and a <strong>33% drop in handle time</strong>.</p>
+    <div class="facts"><span>2 licenses earned</span><span>Penalties $100K&ndash;$120K &rarr; under $25K</span><span>38-FTE pilot: AHT &minus;33%</span><span>120 hrs &rarr; 15 hrs a week</span></div>
+    <p>In April 2025, after a trip to Portugal, I returned to work and was released later that week. It stung. It also pointed me somewhere.</p>
+    <div class="emoji emo">&#128640;&#127919;</div>
+  </div>
+</section>
+
+<section class="chapter" id="ch8">
+  <div class="container">
+    <h2>2025&ndash;2026: Full Circle, Then a New Country</h2>
+    <p>In December 2025 I walked back into Concentrix, the company that absorbed Convergys, where I had started in 2006 in that breakroom. This time I came in as a <strong>Licensed P&amp;C Senior Advisor</strong> on a national insurance carrier's program, the senior escalation point for complex cases. During a new CSAT program launch I carried about <strong>60% of the team's volume</strong> and delivered <strong>98%+ CSAT in the first 30 days</strong>.</p>
+    <p>That engagement wrapped up in July 2026. Life had a bigger plan. I arrived in Portugal on July 30, and on <strong>August 8, 2026</strong> I married my wife, a Portuguese citizen, in a seaside ceremony in Ericeira. A career that started with a $150-a-day lunch cart ended its American chapter with a wedding on the Atlantic coast.</p>
+    <p>Then came the paperwork. As a non-EU spouse I went through Portugal's immigration agency, AIMA, and in <strong>December 2026 my residency was approved</strong>. I live in Portugal now, working remotely, and I'm doing what I have always done: building. <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/projects-hub" target="_top">Six case-study hubs</a>, an <a class="xl" href="https://shaunkrane.wixsite.com/shaunjgarza/execution-playbook" target="_top">execution playbook</a> and this portfolio are the 19-year toolkit, packaged so the next team can use it in 90 days.</p>
+    <div class="facts"><span>Concentrix, full circle</span><span>98%+ CSAT in 30 days</span><span>Married Aug 8, 2026</span><span>Portugal residency approved, Dec 2026</span></div>
+    <div class="emoji emo">&#127754;&#128141;</div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="container">
+    <h3>The Next Chapter Starts With You</h3>
+    <p>I have led teams of up to 700+, protected more than $6MM of revenue from breakage and run programs that produced $7.8M+ in revenue, using a repeatable 90-day playbook.</p>
+    <p>Based in Portugal and open to remote or hybrid roles supporting EU or US operations.</p>
+    <p><strong>Let's write your turnaround story.</strong></p>
+    <a href="https://shaunkrane.wixsite.com/shaunjgarza/projects-hub" target="_top" class="cta-btn">View the Project Hubs</a>
+    <a href="mailto:shaunjgarza@outlook.com" class="cta-btn">Email Me</a>
+  </div>
+</section>
+
+<script>
+(function(){
+  var pc=document.getElementById('particles');
+  if(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    setInterval(function(){
+      if(document.hidden||pc.children.length>14)return;
+      var p=document.createElement('div'),s=Math.random()*6+4;
+      p.className='particle';p.style.width=p.style.height=s+'px';p.style.left=Math.random()*100+'%';
+      p.style.animationDuration=(Math.random()*5+7)+'s';pc.appendChild(p);
+      setTimeout(function(){p.remove()},12000);
+    },900);
+  }
+  var chs=document.querySelectorAll('.chapter');
+  function show(e){e.classList.add('visible')}
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){show(x.target);io.unobserve(x.target)}})},{threshold:.12});
+    chs.forEach(function(c){io.observe(c)});
+  }else{chs.forEach(show)}
+  setTimeout(function(){chs.forEach(show)},6000);
+  document.getElementById('hint').addEventListener('click',function(){document.getElementById('ch1').scrollIntoView({behavior:'smooth'})});
+})();
+</script>
+</body>
+</html>
