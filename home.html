@@ -61,19 +61,19 @@ a{color:inherit}
 .soar span{font-size:.9rem;color:var(--ink)}
 
 /* HUB TILES */
-.hubs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.hubs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.hubs .hub:last-child:nth-child(3n+1){grid-column:1/-1}
 .hub{display:block;background:#fff;border-radius:15px;padding:20px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.08);border-top:5px solid var(--c);transition:transform .25s,box-shadow .25s}
 .hub:hover{transform:translateY(-5px);box-shadow:0 12px 26px rgba(0,0,0,.15)}
 .hub .emo{font-size:1.7rem}
 .hub h3{font-size:1.1rem;color:var(--c);margin:6px 0 4px}
 .hub p{font-size:.92rem;color:var(--ink)}
 .hub em{display:inline-block;margin-top:10px;font-style:normal;font-weight:800;font-size:.85rem;color:var(--c)}
-.pb{display:flex;align-items:center;gap:16px;margin-top:18px;background:linear-gradient(120deg,#12142b,#4b57d6);color:#fff;border-radius:16px;padding:18px 22px;text-decoration:none;transition:transform .25s}
+.pb{display:flex;align-items:center;gap:16px;margin-top:18px;background:linear-gradient(120deg,#0b2238,#0077be);color:#fff;border-radius:16px;padding:18px 22px;text-decoration:none;transition:transform .25s}
 .pb:hover{transform:translateY(-3px)}
 .pb .emo{font-size:2rem}
 .pb b{display:block;font-size:1.1rem}
 .pb span{font-size:.9rem;opacity:.92}
-.pb em{margin-left:auto;font-style:normal;font-weight:800;background:#fff;color:#12142b;border-radius:999px;padding:8px 16px;font-size:.85rem;white-space:nowrap}
+.pb em{margin-left:auto;font-style:normal;font-weight:800;background:#fff;color:#0b2238;border-radius:999px;padding:8px 16px;font-size:.85rem;white-space:nowrap}
 
 /* VERTICALS */
 .chips{display:flex;flex-wrap:wrap;gap:10px}
@@ -191,7 +191,7 @@ a{color:inherit}
 
   <section class="section" id="hubs">
     <h2>Project Hubs <span class="emo">&#128450;&#65039;</span></h2>
-    <p class="lead">Six hubs of case studies with interactive samples that mirror the real work: Excel, SharePoint, Word, PowerPoint, VBA and SOPs.</p>
+    <p class="lead">Seven hubs of case studies with interactive samples that mirror the real work: Excel, SharePoint, Word, PowerPoint, VBA and SOPs.</p>
     <div class="hubs">
       <a class="hub" style="--c:#0a6cc4" href="https://shaunkrane.wixsite.com/shaunjgarza/sales-hub" target="_top"><span class="emo">&#128176;</span><h3>Sales Transformation</h3><p>Close-rate turnarounds, incentive design and real-time sales tracking.</p><em>Explore &rarr;</em></a>
       <a class="hub" style="--c:#00a39a" href="https://shaunkrane.wixsite.com/shaunjgarza/quality-hub" target="_top"><span class="emo">&#9989;</span><h3>Quality Transformation</h3><p>QA turnarounds built on behavior coaching and daily call review.</p><em>Explore &rarr;</em></a>
@@ -199,9 +199,13 @@ a{color:inherit}
       <a class="hub" style="--c:#1fa855" href="https://shaunkrane.wixsite.com/shaunjgarza/customer-experience-hub" target="_top"><span class="emo">&#128172;</span><h3>Customer Experience Journeys</h3><p>NPS alerts, stack ranking and VP-level business reviews.</p><em>Explore &rarr;</em></a>
       <a class="hub" style="--c:#c2187a" href="https://shaunkrane.wixsite.com/shaunjgarza/content-hub" target="_top"><span class="emo">&#128218;</span><h3>Content Creation</h3><p>Playbooks, calculators and SharePoint hubs people actually use.</p><em>Explore &rarr;</em></a>
       <a class="hub" style="--c:#ee6a12" href="https://shaunkrane.wixsite.com/shaunjgarza/coaching-hub" target="_top"><span class="emo">&#129309;</span><h3>Coaching for Success</h3><p>Coaching systems that scale, from daily workshops to platforms.</p><em>Explore &rarr;</em></a>
+      <a class="hub" style="--c:#d3171e" href="https://shaunkrane.wixsite.com/shaunjgarza/workforce-management" target="_top"><span class="emo">&#9201;&#65039;</span><h3>Workforce Management</h3><p>Adherence, attendance, payroll accuracy and capacity planning.</p><em>Explore &rarr;</em></a>
     </div>
     <a class="pb" href="https://shaunkrane.wixsite.com/shaunjgarza/execution-playbook" target="_top"><span class="emo">&#129517;</span><div><b>The Execution Playbook</b><span>SCOE, CIMS, clusters and where each has been tested across 10 verticals.</span></div><em>Open the playbook &rarr;</em></a>
-  </section>
+    <a class="pb" href="https://shaunkrane.wixsite.com/shaunjgarza/awards-results" target="_top"><span class="emo">&#127942;</span><div><b>Awards and Results</b><span>Recognition and the results behind it, 2007 to 2019.</span></div><em>Open &rarr;</em></a>
+    <a class="pb" href="https://shaunkrane.wixsite.com/shaunjgarza/testimonials" target="_top"><span class="emo">&#128172;</span><div><b>Testimonials</b><span>What leaders and colleagues say about working with me.</span></div><em>Open &rarr;</em></a>
+    <a class="pb" href="https://shaunkrane.wixsite.com/shaunjgarza/services" target="_top"><span class="emo">&#129309;</span><div><b>Services and Booking</b><span>Work with me: turnarounds, WFM automation, incentive design. Book a call.</span></div><em>Open &rarr;</em></a>
+      </section>
 
   <section class="section">
     <h2>Industries I Have Worked In <span class="emo">&#127757;</span></h2>
