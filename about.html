@@ -216,5 +216,8 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;background:linear
   document.getElementById('hint').addEventListener('click',function(){document.getElementById('ch1').scrollIntoView({behavior:'smooth'})});
 })();
 </script>
+<script>
+(function(){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('https://shaunkrane.wixsite.com/shaunjgarza')!==0)return;e.preventDefault();try{window.parent.postMessage({type:'krane-nav',url:h},'*');}catch(x){window.open(h,'_blank');}});})();
+</script>
 </body>
 </html>
