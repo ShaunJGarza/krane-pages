@@ -93,4 +93,32 @@ var cc=e.target.closest('[data-close]');if(cc){var mm=cc.closest('.modal');if(mm
 });
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){var op=document.querySelectorAll('.modal.open');if(op.length)closeOne(op[op.length-1])}});
 })();
-</script></body></html>
+</script><!--krane-deeplink-start--><style>.dnav{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 18px;border-top:1px solid #eceef2;background:#fafafa;flex:0 0 auto;font:600 .84rem Inter,system-ui,sans-serif}.dnav button{border:1px solid var(--red);color:var(--red-dark);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;cursor:pointer;max-width:33%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dnav button:hover{background:var(--red);color:#fff}.dnav .cp{background:var(--red);color:#fff;max-width:none}.dnav .cp.ok{background:#1f8a4c;border-color:#1f8a4c}@media(max-width:560px){.dnav{padding:8px 10px;gap:6px}.dnav button{padding:6px 9px;font-size:.72rem}}</style>
+<script>(function(){
+var HUB='wfm',WIXURL='https://shaunkrane.wixsite.com/shaunjgarza/workforce-management';
+function slugify(s){return (s||'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')}
+var mods=[],byslug={};
+function init(){if(mods.length)return;var seen={};document.querySelectorAll('[data-open]').forEach(function(el){var id=el.getAttribute('data-open');if(seen[id])return;var m=document.getElementById(id);if(!m||!m.classList.contains('modal')||m.classList.contains('sample'))return;var t=m.querySelector('.dtitle');if(!t)return;seen[id]=1;var s=slugify(t.textContent);m.setAttribute('data-slug',s);mods.push(m);byslug[s]=m;watch(m)})}
+function embedded(){try{return window.top!==window.self}catch(e){return true}}
+function shareUrl(s){return (embedded()?WIXURL:(location.origin+location.pathname))+'?case='+s}
+function setUrl(s){try{var u=new URL(location.href);if(s)u.searchParams.set('case',s);else u.searchParams.delete('case');u.hash='';history.replaceState(null,'',u.toString())}catch(e){}}
+function post(m){try{if(window.parent&&window.parent!==window)window.parent.postMessage(m,'*')}catch(e){}}
+function openSlug(s){init();var m=byslug[s];if(!m)return false;var open=document.querySelector('.modal.open:not(.sample) .backdrop');if(open)open.click();window.scrollTo(0,0);var el=document.querySelector('[data-open="'+m.id+'"]');if(el)el.click();return true}
+function copy(txt,btn){function ok(){btn.textContent='Link copied';btn.classList.add('ok');setTimeout(function(){btn.textContent='Copy link';btn.classList.remove('ok')},1800)}
+try{navigator.clipboard.writeText(txt).then(ok,fb)}catch(e){fb()}
+function fb(){var a=document.createElement('textarea');a.value=txt;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a);ok()}}
+function ensureNav(m){if(m.querySelector('.dnav'))return;var d=m.querySelector('.dialog');if(!d||d.classList.contains('big'))return;var i=mods.indexOf(m),n=mods.length;if(n<2)return;
+var pv=mods[(i-1+n)%n],nx=mods[(i+1)%n],s=m.getAttribute('data-slug');
+function tt(x){return x.querySelector('.dtitle').textContent}
+var nav=document.createElement('div');nav.className='dnav';
+var b1=document.createElement('button');b1.type='button';b1.textContent='\u2190 '+tt(pv);b1.title='Previous case study';b1.onclick=function(){openSlug(pv.getAttribute('data-slug'))};
+var b2=document.createElement('button');b2.type='button';b2.className='cp';b2.textContent='Copy link';b2.title='Copy a link to this case study';b2.onclick=function(){copy(shareUrl(s),b2)};
+var b3=document.createElement('button');b3.type='button';b3.textContent=tt(nx)+' \u2192';b3.title='Next case study';b3.onclick=function(){openSlug(nx.getAttribute('data-slug'))};
+nav.appendChild(b1);nav.appendChild(b2);nav.appendChild(b3);d.appendChild(nav)}
+function watch(m){new MutationObserver(function(){var s=m.getAttribute('data-slug');if(m.classList.contains('open')){ensureNav(m);setUrl(s);try{document.title=m.querySelector('.dtitle').textContent+' | Shaun J. Garza'}catch(e){}post({type:'krane-case',hub:HUB,slug:s})}else if(!document.querySelector('.modal.open')){setUrl(null);post({type:'krane-case',hub:HUB,slug:''})}}).observe(m,{attributes:true,attributeFilter:['class']})}
+window.addEventListener('message',function(e){var d=e.data;if(d&&d.type==='krane-case'&&d.slug)openSlug(d.slug)});
+init();
+var q=null;try{q=new URLSearchParams(location.search).get('case')}catch(e){}if(!q){var h=(location.hash||'').match(/case=([a-z0-9-]+)/);if(h)q=h[1]}
+if(q)setTimeout(function(){openSlug(q)},300);
+post({type:'krane-ready',hub:HUB});
+})();</script><!--krane-deeplink-end--></body></html>
